@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CTE - kkkkkkkkkkkkkkkPainel Eduvale</title>
+  <title>CTE - Painel Eduvale</title>
 
   <!-- Fonte do site -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -222,8 +222,12 @@
       ).innerHTML = conteudo;
     }
     window.addEventListener('DOMContentLoaded', () => {
-    carregarPagina('home');
+      carregarPagina('home');
+      if (window.innerWidth <= 768) {
+        sidebar.classList.add('fechado');
+      }
     });
+    
   </script>
 
   <!-- JS das notícias do rodapé -->
