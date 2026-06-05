@@ -220,6 +220,10 @@
       document.getElementById(
           "conteudo-principal"
       ).innerHTML = conteudo;
+      
+      if (nomePagina === 'agenda') {
+        carregarAgenda();
+      }
     }
     window.addEventListener('DOMContentLoaded', () => {
       carregarPagina('home');
@@ -304,5 +308,6 @@
 
     carregarNoticias();
   </script>
+  <script src="assets/js/agenda.js"></script>
 </body>
 </html>
