@@ -495,3 +495,34 @@ body {
   color: var(--azul-eduvale);
   font-weight: 600;
 }
+
+/* INSTITUCIONAL */
+
+.lista-principios {
+  padding-left: 20px;
+}
+
+.lista-principios li {
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+.galeria-institucional {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.galeria-institucional img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px var(--sombra);
+  transition: transform 0.2s ease;
+}
+
+.galeria-institucional img:hover {
+  transform: scale(1.02);
+}
